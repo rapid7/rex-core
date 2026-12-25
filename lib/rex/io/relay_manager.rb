@@ -24,7 +24,7 @@ class RelayManager
   # @param sock [::Socket] The source socket that data will be read from.
   # @param sink [#write, #call] A data destination where read data will be sent. It is called
   #   with one parameter, the data to be transferred. If the object exposes a #write method, it will
-  #   be called repeatedly all data is processed and the return value will be used to determine how
+  #   be called repeatedly until all data is processed and the return value will be used to determine how
   #   much of the data was written. If the object exposes a #call method, it will be called once and
   #   must handle processing all the data it is provided.
   # @param name [String] A human-friendly name for the relay used in debug output.
