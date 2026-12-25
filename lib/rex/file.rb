@@ -38,7 +38,7 @@ module FileUtils
     # Keep the trailing slash if exists
     trailing_s = ('\\' if s =~ /\\$/) || ''
 
-    # Check the items (fie/dir) individually
+    # Check the items (file/dir) individually
     s = s.split(/\\/)
 
     # Parse the path prefix
@@ -87,7 +87,7 @@ module FileUtils
   #
   def self.find_full_path(file_name)
 
-    # Check for the absolute fast first
+    # Check for the absolute path first
     if (file_name[0,1] == "/" and ::File.exist?(file_name) and ::File::Stat.new(file_name))
       return file_name
     end

@@ -5,7 +5,7 @@ require 'rex/compat'
 module Rex
 module IO
 
-  # This fiber scheduler is heavily base on
+  # This fiber scheduler is heavily based on
   # https://blog.monotone.dev/ruby/2020/12/25/ruby-3-fiber.html
   class FiberScheduler
     def initialize

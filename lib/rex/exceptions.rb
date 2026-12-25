@@ -243,7 +243,7 @@ end
 ###
 #
 # This exception is raised when an attempt to use an address or port that is
-# already in use or not available occurs. such as binding to a host on a
+# already in use or not available occurs, such as binding to a host on a
 # given port that is already in use, or when a bind address is specified that
 # is not available to the host.
 #
